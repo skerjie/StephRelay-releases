@@ -2,5 +2,14 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>StephRelay</title>
+    <item>
+      <title>0.1.0</title>
+      <pubDate>Mon, 21 Dec 2026 11:12:05 GMT</pubDate>
+      <sparkle:version>53</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>First public build.</p>]]></description>
+      <enclosure url="https://github.com/skerjie/StephRelay-releases/releases/download/v0.1.0/StephRelay-0.1.0.dmg" sparkle:edSignature="WPE/1SF57sUm2zMspEx4POf+4UM8raMdiPtWYCAKzaj/fjbUv1TcS5zfe28lVm7eENv+ZGEGKm/vCh87zLk7Cg==" length="7731451" type="application/octet-stream"/>
+    </item>
   </channel>
 </rss>
