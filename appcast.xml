@@ -3,6 +3,15 @@
   <channel>
     <title>StephRelay</title>
     <item>
+      <title>0.1.1</title>
+      <pubDate>Mon, 21 Dec 2026 20:39:19 GMT</pubDate>
+      <sparkle:version>55</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>New in Analytics: subscribers from App Store Server Notifications, retention by cohort, and paywall numbers from RevenueCat, Superwall and Adapty. Settings can now sync between your Macs through a shared folder.</p>]]></description>
+      <enclosure url="https://github.com/skerjie/StephRelay-releases/releases/download/v0.1.1/StephRelay-0.1.1.dmg" sparkle:edSignature="RSSCHkCPnQ9B/LOjtCN+rufaYzpAQ9ubUwwfsDzH0Fo4XhbzMGjyL4lDmJLt9JohJtP8fDgKs/LNrJ6E9scBDg==" length="7981573" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>0.1.0</title>
       <pubDate>Mon, 21 Dec 2026 11:12:05 GMT</pubDate>
       <sparkle:version>53</sparkle:version>
