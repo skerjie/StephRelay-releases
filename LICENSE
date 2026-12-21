@@ -1,0 +1,39 @@
+StephRelay — End User License Agreement
+
+Copyright (c) 2026 Andrei Palonski. All rights reserved.
+
+This agreement covers the StephRelay application, its updates and the Homebrew
+cask published at https://github.com/skerjie/StephRelay-releases (the "Software").
+By installing or using the Software you accept it.
+
+1. Use
+
+   You may install and use the Software at no cost, for your own projects,
+   commercial or not. Later versions may require a paid license; this
+   agreement then applies to the versions released under it.
+
+2. Restrictions
+
+   You may not:
+
+   a) redistribute, sell, rent or sublicense the Software;
+   b) reverse engineer, decompile or disassemble it, except where the law
+      allows it despite this restriction;
+   c) remove or change its copyright notices.
+
+3. Your data
+
+   The Software stores your API keys in your Mac's Keychain and sends data only
+   to the services you configure (Apple's APIs and the AI provider you choose).
+
+4. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NON-INFRINGEMENT.
+
+5. Limitation of liability
+
+   IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY ARISING FROM THE SOFTWARE OR ITS USE, INCLUDING CHANGES MADE TO
+   YOUR APP STORE CONNECT, APPLE ADS OR OTHER ACCOUNTS THROUGH IT.
