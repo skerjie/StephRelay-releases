@@ -1,6 +1,6 @@
 cask "stephrelay" do
-  version "0.1.1"
-  sha256 "8599147cb4c6900796b4c5d7494a9c594df0624f9b77857a681dfbe7929b35a1"
+  version "0.1.2"
+  sha256 "85bb1a43ac532398ef1c378dd908a1322b51030f4b6d90a4075324c8bc741abe"
 
   url "https://github.com/skerjie/StephRelay-releases/releases/download/v#{version}/StephRelay-#{version}.dmg"
   name "StephRelay"

@@ -3,6 +3,15 @@
   <channel>
     <title>StephRelay</title>
     <item>
+      <title>0.1.2</title>
+      <pubDate>Mon, 21 Dec 2026 21:06:45 GMT</pubDate>
+      <sparkle:version>56</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Fixes a crash a few seconds after launch in 0.1.0 and 0.1.1. If the app closes before it can update itself, download this version manually.</p>]]></description>
+      <enclosure url="https://github.com/skerjie/StephRelay-releases/releases/download/v0.1.2/StephRelay-0.1.2.dmg" sparkle:edSignature="50YSpEcSkSIMfs4mDv0DXcMYI1A5Va0/1OmLfuB2jb7MumMVrEIF/Ej7Ab8/eGb6AZwzMlPjrVhxbiJhNamrDA==" length="7981862" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>0.1.1</title>
       <pubDate>Mon, 21 Dec 2026 20:39:19 GMT</pubDate>
       <sparkle:version>55</sparkle:version>
