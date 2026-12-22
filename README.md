@@ -16,17 +16,7 @@ releases, TestFlight, reviews, metadata, analytics and ASO in one window, withou
 
 ## Install
 
-**Download** the DMG from [Releases](https://github.com/skerjie/StephRelay-releases/releases/latest),
-open it and drag StephRelay to Applications.
-
-**Or with Homebrew:**
-
-```bash
-brew tap skerjie/stephrelay https://github.com/skerjie/StephRelay-releases
-brew install --cask skerjie/stephrelay/stephrelay
-```
-
-StephRelay updates itself: it checks for new versions and asks before installing them.
+**Coming soon.** There is no public build yet.
 
 **Requires** macOS 26 Tahoe or later and an App Store Connect API key
 (Users and Access → Integrations → App Store Connect API).
