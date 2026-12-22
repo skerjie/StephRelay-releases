@@ -23,7 +23,7 @@ open it and drag StephRelay to Applications.
 
 ```bash
 brew tap skerjie/stephrelay https://github.com/skerjie/StephRelay-releases
-brew install --cask stephrelay
+brew install --cask skerjie/stephrelay/stephrelay
 ```
 
 StephRelay updates itself: it checks for new versions and asks before installing them.
