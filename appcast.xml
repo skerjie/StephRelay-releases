@@ -2,32 +2,5 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>StephRelay</title>
-    <item>
-      <title>0.1.2</title>
-      <pubDate>Mon, 21 Dec 2026 21:06:45 GMT</pubDate>
-      <sparkle:version>56</sparkle:version>
-      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Fixes a crash a few seconds after launch in 0.1.0 and 0.1.1. If the app closes before it can update itself, download this version manually.</p>]]></description>
-      <enclosure url="https://github.com/skerjie/StephRelay-releases/releases/download/v0.1.2/StephRelay-0.1.2.dmg" sparkle:edSignature="50YSpEcSkSIMfs4mDv0DXcMYI1A5Va0/1OmLfuB2jb7MumMVrEIF/Ej7Ab8/eGb6AZwzMlPjrVhxbiJhNamrDA==" length="7981862" type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>0.1.1</title>
-      <pubDate>Mon, 21 Dec 2026 20:39:19 GMT</pubDate>
-      <sparkle:version>55</sparkle:version>
-      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>New in Analytics: subscribers from App Store Server Notifications, retention by cohort, and paywall numbers from RevenueCat, Superwall and Adapty. Settings can now sync between your Macs through a shared folder.</p>]]></description>
-      <enclosure url="https://github.com/skerjie/StephRelay-releases/releases/download/v0.1.1/StephRelay-0.1.1.dmg" sparkle:edSignature="RSSCHkCPnQ9B/LOjtCN+rufaYzpAQ9ubUwwfsDzH0Fo4XhbzMGjyL4lDmJLt9JohJtP8fDgKs/LNrJ6E9scBDg==" length="7981573" type="application/octet-stream"/>
-    </item>
-    <item>
-      <title>0.1.0</title>
-      <pubDate>Mon, 21 Dec 2026 11:12:05 GMT</pubDate>
-      <sparkle:version>53</sparkle:version>
-      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>First public build.</p>]]></description>
-      <enclosure url="https://github.com/skerjie/StephRelay-releases/releases/download/v0.1.0/StephRelay-0.1.0.dmg" sparkle:edSignature="WPE/1SF57sUm2zMspEx4POf+4UM8raMdiPtWYCAKzaj/fjbUv1TcS5zfe28lVm7eENv+ZGEGKm/vCh87zLk7Cg==" length="7731451" type="application/octet-stream"/>
-    </item>
   </channel>
 </rss>
